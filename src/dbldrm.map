@@ -1,0 +1,5 @@
+/* Only the C API of include/dbldrm.h is exported. */
+DBLDRM_1 {
+    global: dbldrm_*;
+    local: *;
+};
